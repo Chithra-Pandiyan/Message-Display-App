@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="purple_200">#CE93D8</color>  <!-- Soft Lavender -->
+    <color name="purple_500">#BA68C8</color>  <!-- Medium Purple -->
+    <color name="purple_700">#9C27B0</color>  <!-- Bold Purple -->
+
+    <!-- Accent Colors -->
+    <color name="teal_200">#4DB6AC</color>   <!-- Muted Teal -->
+    <color name="teal_700">#00796B</color>   <!-- Rich Teal -->
+
+    <!-- Background and Text Colors -->
+    <color name="black">#121212</color>      <!-- True Dark Background -->
+    <color name="white">#E0E0E0</color>      <!-- Light Gray for Text on Dark -->
+</resources>
